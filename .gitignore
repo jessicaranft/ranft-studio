@@ -1,0 +1,19 @@
+# Claude Code local files (not part of the website)
+CLAUDE.md
+CLAUDE.local.md
+.claude/
+
+# Netlify CLI
+.netlify/
+
+# Environment files
+.env
+.env.*
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*~
